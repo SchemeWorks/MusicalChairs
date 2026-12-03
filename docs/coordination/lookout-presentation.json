@@ -1,6 +1,6 @@
 {
-  "summary": "Leander completed the CTO review and chose CONTINUE with documentation only. A local runner rent-reconciliation scope and fixture acceptance design is prepared for the existing step 28 card. Acceptance remains 27 steps; conservation still blocks execution. No code, rebuild, pin, query, simulation or transaction changed. Gideon remains accountable; Leander reviews the design.",
-  "plainSummary": "The trial still has 27 accepted steps. A written scope for repairing the payout check is ready for review, with the player’s correct settled payout as the required proof. Gideon owns the work and Leander reviews it; no code or transactions changed, and no other authorized task is ready.",
+  "summary": "The local step 28 remediation scope and fixture design are written for Leander review; execution remains blocked at 27 accepted steps. No code or operational action changed. The sanitized status upload failed during Candid decoding, and readback still shows revision 51. Gideon retains ownership; the existing publisher owner diagnoses visibility. Direct step approval remains answered.",
+  "plainSummary": "The trial still has 27 accepted steps, and the written payout-check repair scope is ready for review. No code or transactions changed. The board update failed, so its earlier version remains live; Gideon keeps responsibility while the existing publisher owner diagnoses the issue, and Leander reviews the design.",
   "glossary": [
     {
       "term": "M14",

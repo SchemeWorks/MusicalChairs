@@ -58,9 +58,9 @@
     {
       "id": "private-board-visibility",
       "title": "Private board visibility and priorities",
-      "status": "done",
-      "blockedReason": "",
-      "nextAction": "Alden's priorities cutover is live (confirmed 2026-10-26). Later updates are event-driven: the priorities, cards, summary and glossary are refreshed together at each material checkpoint.",
+      "status": "blocked",
+      "blockedReason": "The existing mirror setup is retained, but the latest sanitized docs-stage upload failed during Candid argument decoding after type retrieval failed. Read-only reconciliation still shows live revision 51; prepared board, both summaries and priorities remain pending. No retry or alternate route was used.",
+      "nextAction": "Gideon retains accountable board ownership. The existing publisher owner diagnoses Candid retrieval and typed-call compatibility under its normal scope; exact fetch failure and argument field remain unverified. Do not retry, change code/config or use another route under this docs-only task. Preserve the published source and prior live revision; no new task or timer.",
       "cardIds": [
         "LOOKOUT-PROJ"
       ]

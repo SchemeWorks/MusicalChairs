@@ -564,10 +564,10 @@
     },
     {
       "id": "LOOKOUT-PROJ",
-      "state": "Done",
-      "owner": "Gideon (Codex supervisor; routine board sync)",
+      "state": "Blocked",
+      "owner": "Gideon (one accountable board owner)",
       "scope": "Sanitized derived mirror of the native board, kept in sync with the private Lookout board.",
-      "evidenceText": "State detail: existing mirror setup complete; Gideon owns ongoing routine sanitized sync through the same manifest and scoped identity. Claude work has ended. The earlier publisher lock-file failure was a local permission error, not an automatic-review denial. Rob approved future sanitized board updates without repeated questions. At every material change, update all current cards, ordered priorities, both summaries and relevant definitions; validate and push, dry-run, publish only changes, then verify all components and the repository association at the exact source revision with a no-op readback and append the receipt. Any new review denial stops that exact action without an alternate route, identity or executor. Board authority grants no transaction, funding, merge or deployment authority. The repository board stays canonical.",
+      "evidenceText": "State detail: current upload blocked; original mirror setup retained. The one normal publish of the prepared sanitized docs-stage status failed at the initial board update after Candid type retrieval failed; inferred argument types were rejected while parsing a natural number. One read-only readback still showed revision 51: board, technical/plain summaries and priorities remain pending against the prepared candidate, repository association unchanged. No successful newer revision or no-op is claimed. No retry, alternate route, publisher code/config change or new task. Gideon retains delivery accountability; the existing publisher owner diagnoses Candid retrieval and typed-call compatibility under its scoped workflow. Exact fetch failure and affected argument are unverified. Source-only status is preserved, and the local design/private evidence remain excluded from export.",
       "evidenceLinks": []
     },
     {
