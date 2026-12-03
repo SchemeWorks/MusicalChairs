@@ -1,6 +1,6 @@
 {
-  "summary": "The Solana trial remains at 27 accepted steps. Gideon verified the original human operator decision; fresh checks and step 28 simulation passed. Automatic review blocked the exact signed broadcast before process creation, requiring trusted direct authorization. No execution receipt or new journal entry exists. A direct reply in the executor chat is needed; later steps and production remain held.",
-  "plainSummary": "The trial still has 27 accepted steps, and the next payout passed its safety checks and practice run. A safety review blocked sending it, so nothing was sent. Rob needs to approve that exact send directly in the operator chat; the existing plan approval remains recorded, and later work stays held.",
+  "summary": "The Solana trial remains at 27 accepted steps. Direct executor authorization is received, but December 2 preflight failed cash conservation. Saved evidence and existing source suggest a pre-sync rent-accounting mismatch; network cause and remediation remain unverified. No simulation, signing or broadcast occurred. Leander reviews the blocker; no independently authorized ready task was found.",
+  "plainSummary": "The trial still has 27 accepted steps, and Rob has authorized the next payout. A fresh accounting check failed, so nothing was signed or sent. Leander will review the discrepancy before a remedy is chosen; no retry or later step is authorized, and no independent task is ready.",
   "glossary": [
     {
       "term": "M14",
