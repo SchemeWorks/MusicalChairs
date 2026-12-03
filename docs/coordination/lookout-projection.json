@@ -432,9 +432,9 @@
     {
       "id": "M14-A7-CLOSE2",
       "state": "Blocked",
-      "owner": "Gideon (Codex supervisor; operational execution remains held)",
+      "owner": "Gideon (one accountable owner; operational execution held)",
       "scope": "Close round 2 with the 30-day payout and request a second draw (flow steps 32 to 36).",
-      "evidenceText": "State detail: blocked until the deposit matures; part of M14-A7. The 30-day deposit settles no earlier than 30 days after it opened in M14-A7-REOPEN. The plan's earliest time, counted from the actual activation, is 2026-12-06 at 00:14:57 UTC, later if round 2 opened late. By design the pot cannot pay in full, so this payout ends round 2. The keeper then settles the fee, prepares and seals the candidates and requests a second draw. The plan deliberately never captures this draw, even if the oracle answers, to test the deadline path.",
+      "evidenceText": "State detail: Blocked; recorded actual maturity is 2026-12-06 at 01:01:30 UTC, from the retained finalized position opened 2026-11-06 at 01:01:30 UTC plus 30 days. The old 00:14:57 UTC plan forecast is historical, 2,793 seconds earlier. Maturity clears only the time gate: step 28 then steps 29-31 and applicable authorization/operational guards remain outstanding. Maturity starts no countdown; only the actual insolvent step 32 payout closes the round and sets its 600-second deadline. Steps 33-36 must meet that actual window. Completion proof: finalized matching receipts for the pot-capped settlement, close/deadline, committed closing ticket, candidate pages and seal, draw request deliberately uncaptured, and accepted cash/partition/per-wallet spend reconciliation. Step 37 zero-send in-window refusal and 38-39 expiry/finalize are separate evidence. No Ready claim or automatic action. Mirror publication pending Alden.",
       "evidenceLinks": [
         {
           "title": "Draft PR #125 (plan and packet on the branch)",
@@ -447,7 +447,7 @@
       "state": "Blocked",
       "owner": "Gideon (Codex supervisor; operational execution remains held)",
       "scope": "Let the second draw expire and finalize round 2 (flow steps 37 to 39).",
-      "evidenceText": "State detail: blocked until round 2 closes; part of M14-A7; one open test-tool risk; its fix was accepted on 2026-11-02. Inside the 600-second deadline the tool simulates an early expiry and must see it refused, sending nothing. One second after the deadline the keeper records that round 2 ends without a winner because its draw was never captured, then finalizes the round and round 3 opens. This completes the 39-step plan. Open risk, found on 2026-11-01: the old schedule left only seconds to record that refusal. The accepted fix simulates it 30 seconds after the round 2 draw request, inside the deadline; how much of the window is left depends on how quickly the steps before it finish. Only the recorded refusal counts: a missed window is reported and stops the plan, never counted as passed. The risk stays open until the window is met on the test network.",
+      "evidenceText": "State detail: Blocked on actual close 2 and completed predecessors; maturity alone starts no countdown and authorizes no action. Step 37 must produce its own zero-send DeadlineNotReached refusal receipt inside the window from max(the accepted plan lower bound, completion of steps 33-36) through actual close 2 plus 600 seconds inclusive. The schedule is a lower bound, not a promise of 30 seconds after the actual draw request or a guaranteed window width. Only after the actual deadline and required refusal evidence may separately authorized steps 38-39 expire the deliberately uncaptured draw and finalize round 2. Oracle fulfilment does not count as capture. A missed window is missing evidence and stops the plan; later chain state never substitutes. No new execution, timer or readiness claim.",
       "evidenceLinks": [
         {
           "title": "Draft PR #125 (plan and packet on the branch)",
