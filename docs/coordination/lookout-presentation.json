@@ -1,6 +1,6 @@
 {
-  "summary": "The Solana trial remains at 27 accepted steps. Direct executor authorization is received, but December 2 preflight failed cash conservation. Saved evidence and existing source suggest a pre-sync rent-accounting mismatch; network cause and remediation remain unverified. No simulation, signing or broadcast occurred. Leander reviews the blocker; no independently authorized ready task was found.",
-  "plainSummary": "The trial still has 27 accepted steps, and Rob has authorized the next payout. A fresh accounting check failed, so nothing was signed or sent. Leander will review the discrepancy before a remedy is chosen; no retry or later step is authorized, and no independent task is ready.",
+  "summary": "Leander completed the CTO review and chose CONTINUE with documentation only. A local runner rent-reconciliation scope and fixture acceptance design is prepared for the existing step 28 card. Acceptance remains 27 steps; conservation still blocks execution. No code, rebuild, pin, query, simulation or transaction changed. Gideon remains accountable; Leander reviews the design.",
+  "plainSummary": "The trial still has 27 accepted steps. A written scope for repairing the payout check is ready for review, with the player’s correct settled payout as the required proof. Gideon owns the work and Leander reviews it; no code or transactions changed, and no other authorized task is ready.",
   "glossary": [
     {
       "term": "M14",
@@ -321,6 +321,11 @@
     {
       "term": "Codex",
       "definition": "The development assistant now retaining project supervision after Claude work ended."
+    },
+    {
+      "term": "rent provenance",
+      "definition": "Evidence that the applicable rent reserve comes from the relevant runtime schedule and agrees with its quote at a compatible observation context; not established by this written design.",
+      "cardId": "M14-A7-C15"
     }
   ]
 }
