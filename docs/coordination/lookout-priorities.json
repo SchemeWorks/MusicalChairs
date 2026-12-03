@@ -80,9 +80,9 @@
     {
       "id": "legacy-failed-mint-recovery",
       "title": "Legacy failed reward-mint recovery",
-      "status": "blocked",
-      "blockedReason": "Needs a decision on claimant coverage, the original events and duplicate prevention, plus separate recovery authority. It clears only when that decision and authority exist.",
-      "nextAction": "",
+      "status": "paused",
+      "blockedReason": "Historical recovery PARKED/unverified. The retained read-only note is delivered; it does not establish current coverage, per-event amounts, original eligibility/baselines or complete ledger/leg and no-race/replay proof. No remediation is approved.",
+      "nextAction": "Gideon owns the existing card. Wait unless a concrete supportable case or separately authorized bounded scope emerges; require original qualifying-event and beneficiary evidence, complete event/leg ledger history including hashed memos and retries, and no-race/replay proof. Unknown outcomes remain held. No live inventory, claimant export, mint/replay/spend, recovery policy or new approval question; mirror publication awaits Alden.",
       "cardIds": [
         "LEG-2"
       ]

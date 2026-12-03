@@ -607,9 +607,9 @@
     {
       "id": "LEG-2",
       "state": "Blocked",
-      "owner": "Unassigned",
-      "scope": "Recovery for failed legacy PP mints.",
-      "evidenceText": "State detail: Blocked (needs a separate recovery decision). Blocked on a separate decision. Two failed backer mints are recorded live. Signup-gift and cascade losses are inferred from source; their coverage is unknown. Claimant coverage, retry semantics and duplicate prevention must be evidenced first. No compensation, ledger write or mainnet action is authorized.",
+      "owner": "Gideon (one accountable owner)",
+      "scope": "Historical failed reward recovery: retained evidence review delivered; recovery PARKED and unverified.",
+      "evidenceText": "State detail: PARKED; retained read-only evidence note delivered once, not approved remediation. Two historical ICP owner/last-error trap records do not prove event amounts or current coverage. Signup failures were reproduced locally and inferred live without population proof; SOL backer coverage is count-only; historical game-miss map empty. Dependent cascades were not attempted on failed primaries; separate legs/siphons need evidence. A trapped attempt made no mint, but later commits and retries must be excluded. A future separately approved memo upgrade may allow ordinary gift and in-flight backer retries; top-ups never repay abandoned deltas. Resume only for an evidenced original qualifying event, asset/eligibility/amount/baseline/beneficiary, complete event-and-leg ledger history including hashed memos/retries/unknown commits, and explicit no-race/replay proof. Original-id reuse alone is insufficient because the marker follows the await. No live inventory, claimant export, repayment or policy work. Gideon owns the parked card; mirror publication awaits Alden.",
       "evidenceLinks": []
     },
     {

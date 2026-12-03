@@ -1,6 +1,6 @@
 {
-  "summary": "The local step 28 remediation scope and fixture design are written for Leander review; execution remains blocked at 27 accepted steps. No code or operational action changed. The sanitized status upload failed during Candid decoding, and readback still shows revision 51. Gideon retains ownership; the existing publisher owner diagnoses visibility. Direct step approval remains answered.",
-  "plainSummary": "The trial still has 27 accepted steps, and the written payout-check repair scope is ready for review. No code or transactions changed. The board update failed, so its earlier version remains live; Gideon keeps responsibility while the existing publisher owner diagnoses the issue, and Leander reviews the design.",
+  "summary": "The retained legacy recovery evidence note is delivered; Gideon owns the existing card and parks historical recovery as unverified. Claim coverage, amounts, complete ledger linkage and observer race safety are unproved. Local demo delivery remains accepted. No repayment, live inventory or policy is authorized. The source mirror remains unpublished pending Alden’s separate publisher remediation.",
+  "plainSummary": "The practice demo is accepted, but historical missed rewards remain unverified and repayment is on hold. Gideon has reviewed the existing records and owns the parked work; he will wait for a supportable case rather than ask Rob for a blanket decision. The live board still awaits Alden’s publishing repair.",
   "glossary": [
     {
       "term": "M14",
@@ -211,7 +211,7 @@
     },
     {
       "term": "LEG-2",
-      "definition": "The separate question of recovering missed historical rewards. Claim coverage and duplicate prevention must be established before any repayment decision.",
+      "definition": "Historical missed-reward recovery, owned by Gideon and parked as unverified. The read-only evidence note is delivered; original-event coverage, complete ledger history and observer race/replay proof remain prerequisites to any separately authorized recovery.",
       "cardId": "LEG-2"
     },
     {
